@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-icy-cream text-kale-black font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display leading-tight;
+  }
+}
+
+@layer components {
+  /* ── Stamp / badge heading style ── */
+  .stamp-heading {
+    @apply font-display font-black uppercase tracking-tight;
+    letter-spacing: -0.02em;
+  }
+
+  /* ── Primary button ── */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-kale-dark text-icy-cream font-body font-semibold rounded-full text-sm transition-all duration-200 hover:bg-kale-black hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-kale-dark focus:ring-offset-2 active:scale-95;
+  }
+
+  /* ── Secondary button ── */
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-kale-dark text-kale-dark font-body font-semibold rounded-full text-sm transition-all duration-200 hover:bg-kale-dark hover:text-icy-cream focus:outline-none focus:ring-2 focus:ring-kale-dark focus:ring-offset-2 active:scale-95;
+  }
+
+  /* ── Olive accent button ── */
+  .btn-olive {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-olive text-white font-body font-semibold rounded-full text-sm transition-all duration-200 hover:bg-kale-dark hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-olive focus:ring-offset-2 active:scale-95;
+  }
+
+  /* ── Card ── */
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden;
+  }
+
+  /* ── Section padding ── */
+  .section-pad {
+    @apply py-16 md:py-24;
+  }
+
+  /* ── Container ── */
+  .container-site {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* ── Dietary tag ── */
+  .dietary-tag {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  /* ── Gingham background ── */
+  .bg-gingham {
+    background-image: repeating-linear-gradient(
+        0deg, transparent, transparent 19px, rgba(140, 162, 88, 0.07) 20px
+      ),
+      repeating-linear-gradient(
+        90deg, transparent, transparent 19px, rgba(140, 162, 88, 0.07) 20px
+      );
+  }
+}
+
+/* ── Terrazzo accent pattern ── */
+.terrazzo-accent {
+  background-color: #FBF4EF;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(190,158,128,0.3) 2px, transparent 3px),
+    radial-gradient(circle at 70% 60%, rgba(176,181,127,0.3) 3px, transparent 4px),
+    radial-gradient(circle at 50% 80%, rgba(140,162,88,0.2) 2px, transparent 3px),
+    radial-gradient(circle at 85% 15%, rgba(235,171,171,0.3) 2px, transparent 3px),
+    radial-gradient(circle at 40% 50%, rgba(56,78,55,0.15) 1px, transparent 2px);
+  background-size: 120px 120px;
+}
